@@ -11,7 +11,7 @@
         "phone": "+91 7002201534 / +91 84738 91457",
         "location": "Guwahati & New Delhi, India",
         "socials": {
-            "instagram": "https://instagram.com/bluehourcreativestudios",
+            "instagram": "https://www.instagram.com/bluehourcreative.studio/",
             "linkedin": "https://linkedin.com/company/blue-hour-creative-studios",
             "twitter": "https://twitter.com/bluehour_studio",
             "github": "https://github.com/HimonBhuyan"
@@ -43,91 +43,181 @@
         {
             "id": "web_software",
             "icon": "fa-solid fa-code",
-            "title": "Custom Web & SaaS Development",
+            "title": "Website & SaaS Development",
             "category": "Engineering",
             "badge": "Core Tech",
-            "short_desc": "Bespoke web applications, SaaS platforms, and digital portals built with Laravel, React, Node.js, and modern cloud stacks.",
+            "short_label": "Web & SaaS",
+            "short_sub": "Bespoke Code",
+            "url": "/website-development/",
+            "short_desc": "Bespoke websites, SaaS platforms, and digital portals engineered with Laravel, React, Node.js, and modern cloud stacks.",
             "deliverables": [
-                "Full-Stack Web App Architecture",
-                "E-Commerce & High-Conversion Portals",
+                "Full-Stack Web & SaaS Architecture",
                 "Custom APIs & Microservices",
                 "Database Architecture & Optimization",
-                "Sub-second Edge Deployment"
+                "Sub-Second Edge Cloud Deployment",
+                "1 Year Free Maintenance & Security SLA"
             ]
         },
         {
-            "id": "enterprise_crm",
+            "id": "ecommerce_mobile",
+            "icon": "fa-solid fa-bag-shopping",
+            "title": "E-Commerce & Native Mobile Apps",
+            "category": "Engineering",
+            "badge": "D2C & Apps",
+            "short_label": "Commerce & Apps",
+            "short_sub": "iOS, Android & D2C",
+            "url": "/ecommerce-development/",
+            "short_desc": "High-converting D2C storefronts and cross-platform iOS & Android mobile apps powered by Flutter, React Native, and Razorpay/UPI.",
+            "deliverables": [
+                "Luxury Storefronts & Quick-Cart Drawers",
+                "Cross-Platform Native Apps (Flutter / React Native)",
+                "Razorpay, Cashfree & Stripe UPI Checkout",
+                "Inventory, Coupons & Order Dispatch Desks",
+                "Push Notifications & Real-Time Sync"
+            ]
+        },
+        {
+            "id": "qr_food_ordering",
+            "icon": "fa-solid fa-qrcode",
+            "title": "QR-Based Food Ordering Systems",
+            "category": "Automation & QR",
+            "badge": "Hospitality Tech",
+            "short_label": "QR Food Ordering",
+            "short_sub": "Tableside & KOT",
+            "url": "services.php#service_qr_food_ordering",
+            "short_desc": "Instant contactless QR table menus and QR management suites for cafes, restaurants, and food courts with live kitchen routing.",
+            "deliverables": [
+                "Dynamic Table-Wise QR Menu & Modifier Builder",
+                "Live Kitchen Order Ticket (KOT) & POS Sync",
+                "Instant Tableside UPI & Split-Bill Checkout",
+                "Real-Time Order Status & Waiter Call Alerts",
+                "Centralized QR Management & Menu Analytics"
+            ]
+        },
+        {
+            "id": "clinic_automation",
+            "icon": "fa-solid fa-stethoscope",
+            "title": "Clinic Booking Automation",
+            "category": "Automation & QR",
+            "badge": "Healthcare Tech",
+            "short_label": "Clinic Automation",
+            "short_sub": "Booking & Queue AI",
+            "url": "services.php#service_clinic_automation",
+            "short_desc": "Automated patient scheduling, doctor slot management, WhatsApp reminders, and live token queues for clinics and diagnostic hubs.",
+            "deliverables": [
+                "24/7 Doctor Slot & Multi-Branch Booking Portal",
+                "Automated WhatsApp Appointment & Follow-Up Alerts",
+                "Live OPD Token Queue & Waiting Room Display",
+                "Digital Patient Intake & Prescription History",
+                "Lab Report Delivery & Billing Integration"
+            ]
+        },
+        {
+            "id": "ai_automation",
+            "icon": "fa-solid fa-robot",
+            "title": "AI Automation Pipeline Projects",
+            "category": "Automation & QR",
+            "badge": "AI Workflows",
+            "short_label": "AI Pipelines",
+            "short_sub": "Agents & Workflows",
+            "url": "services.php#service_ai_automation",
+            "short_desc": "End-to-end AI workflow pipelines, custom LLM agents, and intelligent business automations connecting your CRM, WhatsApp, and operations.",
+            "deliverables": [
+                "Custom LLM Agents & RAG Knowledge Assistants",
+                "n8n / API Multi-Step Workflow Orchestration",
+                "24/7 AI WhatsApp & Web Lead Qualification Bots",
+                "Automated Invoice, PDF & Document Extraction",
+                "CRM Auto-Enrichment & Scheduled Reporting"
+            ]
+        },
+        {
+            "id": "erp_systems",
             "icon": "fa-solid fa-network-wired",
-            "title": "Enterprise ERP, CRM & Logistics",
+            "title": "Enterprise ERP Systems",
             "category": "Engineering",
             "badge": "Enterprise",
-            "short_desc": "Mission-critical enterprise software, campus management ERPs, logistics dispatch systems, and role-based staff portals.",
+            "short_label": "ERP Systems",
+            "short_sub": "Fleet, HR & Portals",
+            "url": "services.php#service_erp_systems",
+            "short_desc": "Mission-critical custom ERP suites, inventory & billing engines, university CRMs, and fleet logistics dispatch platforms.",
             "deliverables": [
-                "Consignment & Fleet Management Systems",
-                "Campus & University CRM Suites",
-                "Real-Time Telemetry & Tracking",
-                "Granular Role-Based Access Control",
-                "Audit Logging & Financial Reporting"
+                "Inventory, GST Billing & Multi-Branch Accounting",
+                "HR, Payroll & Shift Roster Management",
+                "Consignment, Fleet & Campus CRM Suites",
+                "Granular Role-Based Access Control (RBAC)",
+                "Audit Logging & Real-Time Executive Dashboards"
             ]
         },
         {
-            "id": "mobile_ai",
-            "icon": "fa-solid fa-mobile-screen-button",
-            "title": "Mobile Apps & Edge AI Systems",
-            "category": "Engineering",
-            "badge": "Innovation",
-            "short_desc": "Cross-platform mobile apps for iOS and Android powered by Flutter, React Native, and on-device machine learning models.",
-            "deliverables": [
-                "Cross-Platform Native Apps (Flutter/React Native)",
-                "Edge Machine Learning & Computer Vision",
-                "Offline-First Data Synchronization",
-                "Live Geofencing & GPS Telemetry",
-                "In-App Payment & Push Notification Desks"
-            ]
-        },
-        {
-            "id": "social_media_marketing",
+            "id": "social_performance",
             "icon": "fa-solid fa-chart-line",
-            "title": "Social Media Marketing & Growth",
+            "title": "Social Media & Performance Ads",
             "category": "Creative Marketing",
-            "badge": "Viral Growth",
-            "short_desc": "End-to-end social media management across Instagram, LinkedIn, and Meta that builds passionate communities and brand authority.",
+            "badge": "4.8X ROAS",
+            "short_label": "Social & Ads",
+            "short_sub": "Reels & Meta Ads",
+            "url": "/social-media-management/",
+            "short_desc": "End-to-end social media management, cinematic reels, and data-backed Meta & Google performance ad campaigns that scale revenue.",
             "deliverables": [
-                "Strategic Content Calendars & Editorial Direction",
-                "Short-Form Video Production (Reels & Shorts)",
-                "Community Management & Active Engagement",
-                "Viral Growth Hacking & Trend Capitalization",
-                "Multi-Platform Brand Positioning"
+                "Strategic Content Calendars & Reel Production",
+                "Meta Ads (Instagram & Facebook Sales Funnels)",
+                "Google Search & Shopping Ad Campaigns",
+                "Server-Side CAPI Pixel & Attribution Tracking",
+                "Active Community Management & Brand Growth"
             ]
         },
         {
-            "id": "performance_ads",
-            "icon": "fa-solid fa-bullseye",
-            "title": "Paid Ads & Performance Marketing",
+            "id": "seo_growth",
+            "icon": "fa-solid fa-magnifying-glass",
+            "title": "SEO & Local Search Growth",
             "category": "Creative Marketing",
-            "badge": "ROI Focused",
-            "short_desc": "Data-backed paid advertising across Meta Ads, Google Search & Display, driving qualified leads, high ROAS, and customer acquisition.",
+            "badge": "Organic Rank",
+            "short_label": "SEO Growth",
+            "short_sub": "Google Top Rank",
+            "url": "/seo-digital-marketing/",
+            "short_desc": "Technical SEO, schema architecture, Google Business Profile domination, and content funnels built to capture high-intent search traffic.",
             "deliverables": [
-                "Meta Ads (Instagram & Facebook Lead & Sales Funnels)",
-                "Google Ads & Intent-Driven Search Campaigns",
-                "Custom Retargeting & Lookalike Audiences",
-                "Ad Creative A/B Testing & Optimization",
-                "Real-Time Attribution & ROAS Dashboards"
+                "Technical SEO Audits & Core Web Vitals Tuning",
+                "Local SEO & Google Maps Pack Optimization",
+                "Structured JSON-LD Schema Implementation",
+                "High-Intent Keyword & Competitor Strategy",
+                "Monthly Organic Traffic & Ranking Reports"
             ]
         },
         {
             "id": "brand_creative",
-            "icon": "fa-solid fa-wand-magic-sparkles",
-            "title": "Brand Identity & Visual Storytelling",
+            "icon": "fa-solid fa-palette",
+            "title": "Brand Collateral & Visual Identity",
             "category": "Creative Marketing",
-            "badge": "Creative Direction",
-            "short_desc": "Crafting iconic visual identities, luxury packaging, brand guidelines, and high-impact digital graphics that leave lasting impressions.",
+            "badge": "Design Studio",
+            "short_label": "Brand & Visuals",
+            "short_sub": "Logos & Collateral",
+            "url": "/branding-design/",
+            "short_desc": "Iconic logo systems, luxury packaging, print & digital brand collateral, and editorial visual storytelling that commands authority.",
             "deliverables": [
-                "Logo Design & Visual Identity Systems",
-                "Design Guidelines & Typography Kits",
+                "Logo Design & Complete Visual Identity Kits",
+                "Brand Collateral, Brochures & Menu Design",
                 "Packaging, Merchandise & Print Assets",
-                "Motion Graphics & Dynamic Social Assets",
-                "Luxury & Editorial Aesthetic Direction"
+                "Typography, Color Systems & Brand Guidelines",
+                "Motion Graphics & Campaign Visual Direction"
+            ]
+        },
+        {
+            "id": "security_biometric",
+            "icon": "fa-solid fa-fingerprint",
+            "title": "Biometric Attendance & CCTV Systems",
+            "category": "Engineering",
+            "badge": "Smart Premises",
+            "short_label": "Biometric & CCTV",
+            "short_sub": "Access & Surveillance",
+            "url": "services.php#service_security_biometric",
+            "short_desc": "Integrated biometric attendance hardware syncing directly with payroll/ERP alongside commercial HD/IP CCTV surveillance setups.",
+            "deliverables": [
+                "Fingerprint & Face-Recognition Attendance Sync",
+                "Direct Payroll, Shift & Leave ERP Integration",
+                "HD / IP CCTV Surveillance & NVR Configuration",
+                "Mobile Remote Viewing & Motion Alert Setup",
+                "On-Site Installation & Hardware Maintenance"
             ]
         }
     ],
@@ -154,6 +244,33 @@
         }
     ],
     "projects": [
+        {
+            "id": "mellowood",
+            "title": "MELLOWOOD — Modern Unisex Perfumes & Discovery Sets",
+            "category": "ecommerce web marketing",
+            "filter_tag": "ecommerce",
+            "category_label": "Luxury Fragrance & D2C E-Commerce",
+            "image": "assets/images/project_mellowood.jpg",
+            "client": "Mellowood Fragrances",
+            "duration": "2 Months",
+            "description": "Minimalist luxury Shopify e-commerce storefront crafted for Mellowood — modern unisex perfumes designed for quiet confidence. Featuring fragrance finder journeys, discovery set bundles, free Pan-India shipping announcements, and architectural bottle storytelling for scents including Origin, Obsidian, Limitless, and After Glow.",
+            "highlights": [
+                "Custom minimalist luxury storefront engineered for unisex fine fragrances and Eau de Parfum collections",
+                "Interactive 'Find Your Fragrance' scent-matching quiz and curated Discovery Set bundle funnel",
+                "Clean editorial product presentation showcasing Origin, Obsidian, Limitless, and After Glow editions",
+                "Integrated search, customer account portal, slide-out cart drawer, and free Pan-India shipping banner",
+                "High-fashion neutral aesthetic tailored for mobile shoppers and social ad conversion"
+            ],
+            "tags": [
+                "Shopify",
+                "E-Commerce",
+                "Luxury Fragrance",
+                "Discovery Sets",
+                "D2C Brand"
+            ],
+            "github": "#",
+            "live": "https://www.mellowood.in/"
+        },
         {
             "id": "moh_studios",
             "title": "MOH Atelier — The Poetry of Gujarati Handcraft",
@@ -967,7 +1084,7 @@
                 "Campaign Production"
             ],
             "socials": {
-                "instagram": "https://instagram.com/bluehourcreativestudios",
+                "instagram": "https://www.instagram.com/bluehourcreative.studio/",
                 "linkedin": "https://linkedin.com/company/blue-hour-creative-studios",
                 "email": "bluehourcreativestudio8@gmail.com",
                 "whatsapp": "https://wa.me/918473891457",

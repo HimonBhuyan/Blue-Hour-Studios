@@ -123,6 +123,23 @@ require_once __DIR__ . '/includes/header.php';
             </a>
           </div>
 
+          <!-- Instant Hero Quick Access to Instagram Profile & Reel -->
+          <div class="hero-insta-quickbar">
+            <a href="https://www.instagram.com/bluehourcreative.studio/" target="_blank" rel="noopener noreferrer" class="hero-insta-badge">
+              <span class="hero-insta-icon"><i class="fa-brands fa-instagram"></i></span>
+              <span>@bluehourcreative.studio</span>
+            </a>
+            <span style="opacity: 0.35;">|</span>
+            <a href="https://www.instagram.com/reel/DffIXWVzvp2/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==" target="_blank" rel="noopener noreferrer" class="hero-insta-action">
+              <i class="fa-solid fa-play" style="font-size: 0.72rem;"></i>
+              <span>Watch Studio Reel</span>
+            </a>
+            <span style="opacity: 0.35;">&bull;</span>
+            <a href="instagram.php" class="hero-insta-action" style="color: inherit; opacity: 0.85;">
+              <span>Insta Page &rarr;</span>
+            </a>
+          </div>
+
           <!-- Quick Metrics Strip -->
           <div style="display: flex; gap: 2rem; flex-wrap: wrap; border-top: 1px dashed rgba(255,255,255,0.12); padding-top: 1.5rem;">
             <div>
@@ -155,40 +172,40 @@ require_once __DIR__ . '/includes/header.php';
             </svg>
           </div>
 
-          <!-- Interactive Backing Polaroid 1 (Top-Left: MOH Atelier) -->
-          <div class="hero-backing-polaroid backing-polaroid-left" data-project-open="moh-studios" role="button" tabindex="0" title="Click to inspect MOH Atelier blueprint">
+          <!-- Interactive Backing Polaroid 1 (Top-Left: Mellowood) -->
+          <div class="hero-backing-polaroid backing-polaroid-left" data-project-open="mellowood" role="button" tabindex="0" title="Click to inspect Mellowood blueprint">
             <span class="washi-tape washi-tape-top" style="width: 68px; height: 20px; top: -10px;"></span>
             <div class="backing-polaroid-img">
-              <img src="assets/images/project_moh_studios.jpg" alt="MOH Atelier">
-              <span class="backing-polaroid-live"><i class="fa-solid fa-expand"></i></span>
+              <img src="assets/images/project_mellowood.jpg" alt="Mellowood Fragrances">
+              <a href="https://www.mellowood.in/" target="_blank" rel="noopener noreferrer" class="backing-polaroid-live" title="Open Live Site" aria-label="Open Mellowood Live Site" onclick="event.stopPropagation();"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
             </div>
             <div class="backing-polaroid-meta">
-              <span class="backing-polaroid-caption">MOH Atelier &bull; Bridal</span>
+              <span class="backing-polaroid-caption">Mellowood &bull; Fragrances</span>
               <span class="backing-polaroid-tag">Inspect &rarr;</span>
             </div>
           </div>
 
-          <!-- Interactive Backing Polaroid 2 (Bottom-Right: Pahervesh) -->
-          <div class="hero-backing-polaroid backing-polaroid-right" data-project-open="pahervesh" role="button" tabindex="0" title="Click to inspect Pahervesh blueprint">
+          <!-- Interactive Backing Polaroid 2 (Bottom-Right: Rina Hazarika) -->
+          <div class="hero-backing-polaroid backing-polaroid-right" data-project-open="rina_hazarika" role="button" tabindex="0" title="Click to inspect Rina Hazarika blueprint">
             <span class="washi-tape washi-tape-top" style="width: 64px; height: 19px; top: -9px;"></span>
             <div class="backing-polaroid-img">
-              <img src="assets/images/project_pahervesh.jpg" alt="Pahervesh Jaipur">
-              <span class="backing-polaroid-live"><i class="fa-solid fa-expand"></i></span>
+              <img src="assets/images/project_rina_hazarika.jpg" alt="Rina Hazarika — Axomiya Bastra &amp; Alonkar">
+              <a href="https://rinahazarika-clothing.vercel.app/" target="_blank" rel="noopener noreferrer" class="backing-polaroid-live" title="Open Live Site" aria-label="Open Rina Hazarika Live Site" onclick="event.stopPropagation();"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
             </div>
             <div class="backing-polaroid-meta">
-              <span class="backing-polaroid-caption">Pahervesh &bull; 4.8X ROAS</span>
+              <span class="backing-polaroid-caption">Rina Hazarika &bull; Axomiya Bastra</span>
               <span class="backing-polaroid-tag">Inspect &rarr;</span>
             </div>
           </div>
 
-          <!-- Interactive Backing Polaroid 3 (Bottom-Left: TehNoor Veils) -->
-          <div class="hero-backing-polaroid backing-polaroid-bottom-left" data-project-open="tehnoor-veils" role="button" tabindex="0" title="Click to inspect TehNoor Veils blueprint">
+          <!-- Interactive Backing Polaroid 3 (Bottom-Left: Knots & Facets) -->
+          <div class="hero-backing-polaroid backing-polaroid-bottom-left" data-project-open="knots_facets" role="button" tabindex="0" title="Click to inspect Knots &amp; Facets blueprint">
             <div class="backing-polaroid-img">
-              <img src="assets/images/project_tehnoor_veils.jpg" alt="TehNoor Veils">
-              <span class="backing-polaroid-live"><i class="fa-solid fa-expand"></i></span>
+              <img src="assets/images/project_knots_facets.jpg" alt="Knots &amp; Facets">
+              <a href="https://knots-facets.vercel.app/" target="_blank" rel="noopener noreferrer" class="backing-polaroid-live" title="Open Live Site" aria-label="Open Knots &amp; Facets Live Site" onclick="event.stopPropagation();"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
             </div>
             <div class="backing-polaroid-meta">
-              <span class="backing-polaroid-caption">TehNoor &bull; UAE Modest</span>
+              <span class="backing-polaroid-caption">Knots &amp; Facets &bull; Crafts</span>
               <span class="backing-polaroid-tag">Inspect &rarr;</span>
             </div>
           </div>
@@ -270,62 +287,22 @@ require_once __DIR__ . '/includes/header.php';
             <img src="assets/images/doodle_arrow.svg" alt="Arrow" class="doodle-arrow-icon">
           </h2>
         </div>
-        <p style="font-family: var(--font-body); font-size: 0.98rem; color: var(--text-kraft-muted); max-width: 440px;">
-          From raw code architecture to viral brand marketing &mdash; six specialized craft disciplines built under one studio roof.
+        <p style="font-family: var(--font-body); font-size: 0.98rem; color: var(--text-kraft-muted); max-width: 460px;">
+          From AI automation pipelines, QR food ordering, and clinic booking systems to enterprise ERPs and viral growth &mdash; ten specialized studio disciplines under one roof.
         </p>
       </div>
 
-      <!-- 6 Disciplines Grid -->
+      <!-- 10 Disciplines Grid (Rendered Dynamically from data/agency.json) -->
       <div class="disciplines-grid">
-        
-        <a href="/website-development/" class="discipline-card">
-          <div class="discipline-icon-box">
-            <i class="fa-solid fa-code"></i>
-          </div>
-          <h3 class="discipline-name">Web &amp; SaaS</h3>
-          <span class="discipline-sub">Bespoke Code</span>
-        </a>
-
-        <a href="/ecommerce-development/" class="discipline-card">
-          <div class="discipline-icon-box">
-            <i class="fa-solid fa-bag-shopping"></i>
-          </div>
-          <h3 class="discipline-name">E-Commerce</h3>
-          <span class="discipline-sub">High Conversion</span>
-        </a>
-
-        <a href="services.php#mobile" class="discipline-card">
-          <div class="discipline-icon-box">
-            <i class="fa-solid fa-mobile-screen-button"></i>
-          </div>
-          <h3 class="discipline-name">Mobile Apps</h3>
-          <span class="discipline-sub">iOS &amp; Android</span>
-        </a>
-
-        <a href="/social-media-management/" class="discipline-card">
-          <div class="discipline-icon-box">
-            <i class="fa-solid fa-chart-line"></i>
-          </div>
-          <h3 class="discipline-name">Social Growth</h3>
-          <span class="discipline-sub">4.8X Ad ROAS</span>
-        </a>
-
-        <a href="/branding-design/" class="discipline-card">
-          <div class="discipline-icon-box">
-            <i class="fa-solid fa-palette"></i>
-          </div>
-          <h3 class="discipline-name">Branding</h3>
-          <span class="discipline-sub">Luxury Identity</span>
-        </a>
-
-        <a href="/seo-digital-marketing/" class="discipline-card">
-          <div class="discipline-icon-box">
-            <i class="fa-solid fa-network-wired"></i>
-          </div>
-          <h3 class="discipline-name">Enterprise ERP</h3>
-          <span class="discipline-sub">Fleet &amp; Portals</span>
-        </a>
-
+        <?php foreach ($services as $srv): ?>
+          <a href="<?= htmlspecialchars($srv['url'] ?? ('services.php#service_' . $srv['id'])) ?>" class="discipline-card">
+            <div class="discipline-icon-box">
+              <i class="<?= htmlspecialchars($srv['icon']) ?>"></i>
+            </div>
+            <h3 class="discipline-name"><?= htmlspecialchars($srv['short_label'] ?? $srv['title']) ?></h3>
+            <span class="discipline-sub"><?= htmlspecialchars($srv['short_sub'] ?? $srv['badge']) ?></span>
+          </a>
+        <?php endforeach; ?>
       </div>
 
     </div>
@@ -436,15 +413,18 @@ require_once __DIR__ . '/includes/header.php';
           </p>
 
           <!-- Spotlight Card with Washi Tape -->
-          <div class="spotlight-dark-card" style="position: relative; background: var(--bg-dark-card); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 1.5rem; box-shadow: 0 16px 40px rgba(0,0,0,0.5);">
+          <div class="spotlight-dark-card" data-project-open="knots_facets" role="button" tabindex="0" style="position: relative; background: var(--bg-dark-card); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; padding: 1.5rem; box-shadow: 0 16px 40px rgba(0,0,0,0.5); cursor: pointer;">
             <span class="washi-tape washi-tape-top"></span>
             <div style="width: 100%; aspect-ratio: 16/9; overflow: hidden; border-radius: 4px; margin-bottom: 1rem;">
-              <img src="assets/images/project_moh_studios.jpg" alt="MOH Atelier" style="width: 100%; height: 100%; object-fit: cover;">
+              <img src="assets/images/project_knots_facets.jpg" alt="Knots &amp; Facets — Handmade Crafts &amp; Jewellery" style="width: 100%; height: 100%; object-fit: cover;">
             </div>
-            <span class="polaroid-tag" style="background: rgba(232,141,56,0.15); color: var(--accent-orange); border-color: rgba(232,141,56,0.3); margin-bottom: 0.5rem; display: inline-block;">FLAGSHIP LAUNCH</span>
-            <h4 style="font-family: var(--font-hand); font-size: 1.6rem; font-weight: 700; color: #FFF; margin-bottom: 0.35rem;">MOH Atelier &bull; Ahmedabad</h4>
+            <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.5rem;">
+              <span class="polaroid-tag" style="background: rgba(232,141,56,0.15); color: var(--accent-orange); border-color: rgba(232,141,56,0.3); display: inline-block;">FLAGSHIP LAUNCH</span>
+              <a href="https://knots-facets.vercel.app/" target="_blank" rel="noopener noreferrer" style="font-family: var(--font-hand); font-size: 1.1rem; font-weight: 700; color: var(--accent-orange);" onclick="event.stopPropagation();">Visit Live &rarr;</a>
+            </div>
+            <h4 style="font-family: var(--font-hand); font-size: 1.6rem; font-weight: 700; color: #FFF; margin-bottom: 0.35rem;">Knots &amp; Facets &bull; Guwahati</h4>
             <p style="font-family: var(--font-body); font-size: 0.88rem; color: var(--text-muted); line-height: 1.5;">
-              Bespoke luxury bridal maison storefront featuring pure silk handloom showcase and private salon suite booking desk.
+              Bespoke digital atelier and luxury e-commerce storefront featuring handcrafted crystal jewellery, slow cotton crochet pieces, interactive lookbook, and slide-out cart drawer.
             </p>
           </div>
         </div>
@@ -542,6 +522,39 @@ require_once __DIR__ . '/includes/header.php';
       <!-- Partner Logos Strip (Polaroid Client Tiles with Name & Category Below Logo) -->
       <div class="partner-logos-grid">
         
+        <a href="https://www.mellowood.in/" target="_blank" rel="noopener noreferrer" class="partner-brand-card">
+          <span class="washi-tape washi-tape-top" style="width: 56px; height: 18px; top: -9px;"></span>
+          <div class="partner-logo-box" style="background: #F9F6F1;">
+            <img src="assets/images/client_mellowood_sq.png" alt="Mellowood Fragrances">
+          </div>
+          <div class="partner-brand-info">
+            <strong class="partner-brand-name">Mellowood</strong>
+            <span class="partner-brand-sub">Luxury Fragrances</span>
+          </div>
+        </a>
+
+        <a href="https://knots-facets.vercel.app/" target="_blank" rel="noopener noreferrer" class="partner-brand-card">
+          <span class="washi-tape washi-tape-top" style="width: 56px; height: 18px; top: -9px;"></span>
+          <div class="partner-logo-box" style="background: #FBF6EE;">
+            <img src="assets/images/client_knots_facets_sq.jpg" alt="Knots &amp; Facets">
+          </div>
+          <div class="partner-brand-info">
+            <strong class="partner-brand-name">Knots &amp; Facets</strong>
+            <span class="partner-brand-sub">Crafts &amp; Jewellery</span>
+          </div>
+        </a>
+
+        <a href="https://rinahazarika-clothing.vercel.app/" target="_blank" rel="noopener noreferrer" class="partner-brand-card">
+          <span class="washi-tape washi-tape-top" style="width: 56px; height: 18px; top: -9px;"></span>
+          <div class="partner-logo-box" style="background: #1E0C0E;">
+            <img src="assets/images/client_rina_hazarika_sq.svg" alt="Rina Hazarika">
+          </div>
+          <div class="partner-brand-info">
+            <strong class="partner-brand-name">Rina Hazarika</strong>
+            <span class="partner-brand-sub">Axomiya Bastra &amp; Alonkar</span>
+          </div>
+        </a>
+
         <a href="https://paherveshbyakshree.vercel.app/" target="_blank" rel="noopener noreferrer" class="partner-brand-card">
           <span class="washi-tape washi-tape-top" style="width: 56px; height: 18px; top: -9px;"></span>
           <div class="partner-logo-box" style="background: #FCE4E2;">
@@ -564,50 +577,78 @@ require_once __DIR__ . '/includes/header.php';
           </div>
         </a>
 
-        <a href="https://mohstudios.vercel.app/" target="_blank" rel="noopener noreferrer" class="partner-brand-card">
-          <span class="washi-tape washi-tape-top" style="width: 56px; height: 18px; top: -9px;"></span>
-          <div class="partner-logo-box" style="background: #140E0A;">
-            <img src="assets/images/client_moh_sq.svg" alt="MOH Atelier">
-          </div>
-          <div class="partner-brand-info">
-            <strong class="partner-brand-name">MOH Atelier</strong>
-            <span class="partner-brand-sub">Luxury Bridal Maison</span>
-          </div>
-        </a>
+      </div>
 
-        <a href="https://tmhotel.vercel.app/" target="_blank" rel="noopener noreferrer" class="partner-brand-card">
-          <span class="washi-tape washi-tape-top" style="width: 56px; height: 18px; top: -9px;"></span>
-          <div class="partner-logo-box" style="background: #16080D;">
-            <img src="assets/images/client_tm_hotel_sq.svg" alt="T.M. Hotel Madurai">
-          </div>
-          <div class="partner-brand-info">
-            <strong class="partner-brand-name">T.M. Hotel</strong>
-            <span class="partner-brand-sub">Heritage Hospitality</span>
-          </div>
-        </a>
+    </div>
+  </section>
 
-        <a href="https://raahatbyparitha-two.vercel.app/" target="_blank" rel="noopener noreferrer" class="partner-brand-card">
-          <span class="washi-tape washi-tape-top" style="width: 56px; height: 18px; top: -9px;"></span>
-          <div class="partner-logo-box" style="background: #0E0B0A;">
-            <img src="assets/images/client_raahat_sq.png" alt="Raahat by Paritha">
-          </div>
-          <div class="partner-brand-info">
-            <strong class="partner-brand-name">Raahat by Paritha</strong>
-            <span class="partner-brand-sub">Royal Groomswear</span>
-          </div>
-        </a>
+  <!-- ========================================================================
+       5B. "ON INSTAGRAM @BLUEHOURCREATIVE.STUDIO" (SCRAPBOOK FEED SECTION)
+       ======================================================================== -->
+  <section style="background: var(--bg-dark-elevated); padding: 4.5rem 0 5rem; position: relative; border-top: 1px dashed rgba(255,255,255,0.08);" id="instagram">
+    <div class="container">
 
-        <a href="https://cup-2-eat-ochre.vercel.app/" target="_blank" rel="noopener noreferrer" class="partner-brand-card">
-          <span class="washi-tape washi-tape-top" style="width: 56px; height: 18px; top: -9px;"></span>
-          <div class="partner-logo-box" style="background: #081B13;">
-            <img src="assets/images/client_cup2eat_sq.jpg" alt="Cup2Eat">
+      <!-- Section Heading -->
+      <div style="display: flex; align-items: flex-end; justify-content: space-between; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 2.5rem;">
+        <div>
+          <div class="script-kicker" style="font-size: 1.55rem;">
+            <i class="fa-brands fa-instagram" style="color: var(--accent-orange);"></i>
+            <span>Live From Instagram</span>
+            <img src="assets/images/doodle_starburst.svg" alt="Sparkle" style="width: 18px; height: 18px;">
           </div>
-          <div class="partner-brand-info">
-            <strong class="partner-brand-name">Cup2Eat</strong>
-            <span class="partner-brand-sub">Eco Food-Tech Brand</span>
-          </div>
-        </a>
+          <h2 style="font-family: var(--font-hand); font-size: clamp(2.3rem, 4.2vw, 3.3rem); font-weight: 700; color: #FFFDF9; line-height: 1.08;">
+            Studio Reels, Drops &amp; Creative Stories.
+          </h2>
+        </div>
 
+        <div style="display: flex; gap: 0.85rem; flex-wrap: wrap;">
+          <a href="instagram.php" class="btn-craft-outline" style="padding: 0.7rem 1.4rem; font-size: 0.9rem;">
+            <span>Open Studio Insta Page</span>
+            <i class="fa-solid fa-arrow-right" style="font-size: 0.78rem;"></i>
+          </a>
+          <a href="https://www.instagram.com/bluehourcreative.studio/" target="_blank" rel="noopener noreferrer" class="btn-orange-solid" style="padding: 0.72rem 1.55rem; font-size: 0.9rem;">
+            <i class="fa-brands fa-instagram"></i>
+            <span>Follow @bluehourcreative.studio</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Pinned Kraft Instagram Profile Sheet -->
+      <div class="insta-profile-banner">
+        <span class="washi-tape washi-tape-top"></span>
+        <img src="assets/images/doodle_pushpin.svg" alt="" class="pinned-pushpin" style="top: -12px; right: 22px;" aria-hidden="true">
+
+        <div class="insta-profile-left">
+          <div class="insta-avatar-ring">
+            <div class="insta-avatar-inner">
+              <img src="assets/images/blue_hour_symbol.png" alt="@bluehourcreative.studio">
+            </div>
+          </div>
+          <div>
+            <div style="display: flex; align-items: center; gap: 0.65rem; flex-wrap: wrap; margin-bottom: 0.25rem;">
+              <strong style="font-family: var(--font-display); font-size: 1.25rem; color: #211913;">@bluehourcreative.studio</strong>
+              <span class="polaroid-tag" style="background: var(--accent-orange); color: #FFFDF9; border: none;">DIGITAL CREATOR</span>
+            </div>
+            <p style="font-family: var(--font-body); font-size: 0.92rem; color: #3D2F22; font-weight: 600; margin-bottom: 0.2rem;">
+              Blue Hour Creative Studio
+            </p>
+            <p style="font-family: var(--font-body); font-size: 0.86rem; color: #5C4B3A; max-width: 560px; line-height: 1.45;">
+              Elevating brands through creative digital marketing &amp; strategy &bull; Social Media Management &bull; Content Strategy &bull; Growth &amp; Bespoke Code.
+            </p>
+          </div>
+        </div>
+
+        <?php $reelUrl = 'https://www.instagram.com/reel/DffIXWVzvp2/?utm_source=ig_web_copy_link&evlk=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA=='; ?>
+        <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+          <a href="<?= htmlspecialchars($reelUrl) ?>" target="_blank" rel="noopener noreferrer" class="btn-orange-solid" style="padding: 0.85rem 1.55rem;">
+            <i class="fa-solid fa-play"></i>
+            <span>Watch Official Reel</span>
+          </a>
+          <a href="https://www.instagram.com/bluehourcreative.studio/" target="_blank" rel="noopener noreferrer" class="btn-craft-outline" style="color: #2B2118; border-color: rgba(90,70,50,0.45); padding: 0.85rem 1.45rem;">
+            <span>Visit Instagram Profile</span>
+            <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.78rem;"></i>
+          </a>
+        </div>
       </div>
 
     </div>

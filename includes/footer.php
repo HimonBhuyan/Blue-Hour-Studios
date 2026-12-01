@@ -85,9 +85,9 @@
             Artisanal software engineering and hyper-growth digital acceleration. We engineer high-converting digital storefronts and bespoke software platforms.
           </p>
           <div style="display: flex; gap: 0.65rem;">
-            <a href="https://instagram.com/bluehourcreativestudios" target="_blank" rel="noopener noreferrer" style="width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.06); color: #FFF; display: flex; align-items: center; justify-content: center; font-size: 0.9rem;" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-            <a href="https://linkedin.com/company/blue-hour-creative-studios" target="_blank" rel="noopener noreferrer" style="width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.06); color: #FFF; display: flex; align-items: center; justify-content: center; font-size: 0.9rem;" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-            <a href="https://github.com/HimonBhuyan" target="_blank" rel="noopener noreferrer" style="width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.06); color: #FFF; display: flex; align-items: center; justify-content: center; font-size: 0.9rem;" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="<?= htmlspecialchars($agency['socials']['instagram'] ?? 'https://www.instagram.com/bluehourcreative.studio/') ?>" target="_blank" rel="noopener noreferrer" style="width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.06); color: #FFF; display: flex; align-items: center; justify-content: center; font-size: 0.9rem;" aria-label="Instagram @bluehourcreative.studio"><i class="fa-brands fa-instagram"></i></a>
+            <a href="<?= htmlspecialchars($agency['socials']['linkedin'] ?? 'https://linkedin.com/company/blue-hour-creative-studios') ?>" target="_blank" rel="noopener noreferrer" style="width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.06); color: #FFF; display: flex; align-items: center; justify-content: center; font-size: 0.9rem;" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="<?= htmlspecialchars($agency['socials']['github'] ?? 'https://github.com/HimonBhuyan') ?>" target="_blank" rel="noopener noreferrer" style="width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,0.06); color: #FFF; display: flex; align-items: center; justify-content: center; font-size: 0.9rem;" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
           </div>
         </div>
 
@@ -98,6 +98,7 @@
             <li><a href="services.php">Disciplines &amp; Skills</a></li>
             <li><a href="works.php">Selected Works</a></li>
             <li><a href="pricing.php">Pricing Packages</a></li>
+            <li><a href="instagram.php"><i class="fa-brands fa-instagram" style="color: var(--accent-orange); margin-right: 4px;"></i> @bluehourcreative.studio</a></li>
             <li><a href="brochure.php"><i class="fa-regular fa-file-pdf" style="color: var(--accent-orange); margin-right: 4px;"></i> Rate Card (PDF)</a></li>
             <li><a href="team.php">Founders &amp; Team</a></li>
             <li><a href="contact.php">Reserve a Brief</a></li>
@@ -107,12 +108,14 @@
         <div>
           <h4 class="footer-col-title">Capabilities</h4>
           <ul class="footer-links">
-            <li><a href="/website-development/">Website Development</a></li>
-            <li><a href="/ecommerce-development/">E-Commerce Portals</a></li>
-            <li><a href="/social-media-management/">Social Media Growth</a></li>
-            <li><a href="/branding-design/">Branding &amp; Identity</a></li>
-            <li><a href="/seo-digital-marketing/">SEO &amp; Performance</a></li>
-            <li><a href="/portfolio/">Portfolio Archive</a></li>
+            <li><a href="/website-development/">Website &amp; SaaS Development</a></li>
+            <li><a href="/ecommerce-development/">E-Commerce &amp; Mobile Apps</a></li>
+            <li><a href="services.php#service_qr_food_ordering">QR Food Ordering Systems</a></li>
+            <li><a href="services.php#service_clinic_automation">Clinic Booking Automation</a></li>
+            <li><a href="services.php#service_ai_automation">AI Automation Pipelines</a></li>
+            <li><a href="services.php#service_erp_systems">Enterprise ERP Systems</a></li>
+            <li><a href="/social-media-management/">Social Media &amp; Growth</a></li>
+            <li><a href="/branding-design/">Branding &amp; Visual Identity</a></li>
           </ul>
         </div>
 

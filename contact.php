@@ -134,11 +134,11 @@ require_once __DIR__ . '/includes/header.php';
               <div>
                 <label for="clientService" style="display: block; font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; color: #5C4B3A; text-transform: uppercase; margin-bottom: 0.35rem;">Primary Discipline</label>
                 <select id="clientService" name="service" style="width: 100%; padding: 0.75rem 0.9rem; border-radius: 6px; border: 1.5px solid #D8C6AA; background: #FAF5EC; font-family: var(--font-body); font-size: 0.92rem; color: #211913;">
-                  <option value="Custom Web & SaaS Development" <?= stripos($prefillService, 'web') !== false ? 'selected' : '' ?>>Custom Web &amp; SaaS Development</option>
-                  <option value="Luxury E-Commerce Storefront" <?= stripos($prefillService, 'commerce') !== false ? 'selected' : '' ?>>Luxury E-Commerce Storefront</option>
-                  <option value="Social Media & Performance Marketing" <?= stripos($prefillService, 'social') !== false ? 'selected' : '' ?>>Social Media &amp; Performance Ads</option>
-                  <option value="Enterprise ERP & CRM Suite" <?= stripos($prefillService, 'erp') !== false ? 'selected' : '' ?>>Enterprise ERP &amp; CRM Suite</option>
-                  <option value="Mobile App (iOS & Android)" <?= stripos($prefillService, 'mobile') !== false ? 'selected' : '' ?>>Mobile App (iOS &amp; Android)</option>
+                  <?php foreach ($services as $srv): ?>
+                    <option value="<?= htmlspecialchars($srv['title']) ?>" <?= ($prefillService !== '' && (strcasecmp($prefillService, $srv['title']) === 0 || stripos($srv['title'], $prefillService) !== false || stripos($prefillService, $srv['short_label'] ?? '') !== false)) ? 'selected' : '' ?>>
+                      <?= htmlspecialchars($srv['title']) ?>
+                    </option>
+                  <?php endforeach; ?>
                 </select>
               </div>
             </div>

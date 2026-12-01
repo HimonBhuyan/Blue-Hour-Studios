@@ -27,13 +27,13 @@ require_once __DIR__ . '/includes/header.php';
         </h1>
 
         <p style="font-family: var(--font-body); font-size: 1.08rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 2rem;">
-          We eliminate the friction between full-stack software engineering and viral brand marketing. One unified artisanal studio delivering turnkey enterprise code, luxury design systems, and hyper-growth audience acquisition.
+          From AI automation pipelines, QR food ordering, and clinic booking systems to enterprise ERPs, biometric access, and viral brand marketing &mdash; one unified studio delivering end-to-end execution.
         </p>
 
         <!-- Quick Metrics -->
         <div style="display: flex; gap: 2.25rem; flex-wrap: wrap; border-top: 1px dashed rgba(255,255,255,0.12); padding-top: 1.25rem;">
           <div>
-            <strong style="font-family: var(--font-display); font-size: 1.5rem; color: #FFFDF9; display: block; line-height: 1;">06</strong>
+            <strong style="font-family: var(--font-display); font-size: 1.5rem; color: #FFFDF9; display: block; line-height: 1;"><?= sprintf('%02d', count($services)) ?></strong>
             <span style="font-family: var(--font-hand); font-size: 1.15rem; color: var(--accent-orange); font-weight: 700;">Core Disciplines</span>
           </div>
           <div>
@@ -68,7 +68,7 @@ require_once __DIR__ . '/includes/header.php';
             <span>01 // Handcrafted Studio Menu</span>
           </div>
           <h2 class="disciplines-headline">
-            <span>Two Unified Wings. Six Crafts.</span>
+            <span>Three Unified Wings. Ten Crafts.</span>
             <img src="assets/images/doodle_arrow.svg" alt="Arrow" class="doodle-arrow-icon">
           </h2>
         </div>
@@ -76,8 +76,9 @@ require_once __DIR__ . '/includes/header.php';
         <!-- Filter Buttons on Kraft -->
         <div style="display: flex; gap: 0.6rem; flex-wrap: wrap;">
           <button type="button" class="srv-filter-btn active" data-filter="all" style="background: var(--accent-orange); color: #FFFDF9; border: 1.5px solid var(--accent-orange); padding: 0.45rem 1.1rem; border-radius: 999px; font-weight: 700; font-size: 0.85rem;">[ All Disciplines ]</button>
-          <button type="button" class="srv-filter-btn" data-filter="Engineering" style="background: transparent; color: #2B2118; border: 1.5px solid rgba(90,70,50,0.35); padding: 0.45rem 1.1rem; border-radius: 999px; font-weight: 600; font-size: 0.85rem;">[ Software &amp; Web ]</button>
-          <button type="button" class="srv-filter-btn" data-filter="Creative Marketing" style="background: transparent; color: #2B2118; border: 1.5px solid rgba(90,70,50,0.35); padding: 0.45rem 1.1rem; border-radius: 999px; font-weight: 600; font-size: 0.85rem;">[ Social &amp; Growth ]</button>
+          <button type="button" class="srv-filter-btn" data-filter="Engineering" style="background: transparent; color: #2B2118; border: 1.5px solid rgba(90,70,50,0.35); padding: 0.45rem 1.1rem; border-radius: 999px; font-weight: 600; font-size: 0.85rem;">[ Software, ERP &amp; Security ]</button>
+          <button type="button" class="srv-filter-btn" data-filter="Automation &amp; QR" style="background: transparent; color: #2B2118; border: 1.5px solid rgba(90,70,50,0.35); padding: 0.45rem 1.1rem; border-radius: 999px; font-weight: 600; font-size: 0.85rem;">[ AI, Clinic &amp; QR Systems ]</button>
+          <button type="button" class="srv-filter-btn" data-filter="Creative Marketing" style="background: transparent; color: #2B2118; border: 1.5px solid rgba(90,70,50,0.35); padding: 0.45rem 1.1rem; border-radius: 999px; font-weight: 600; font-size: 0.85rem;">[ Social, SEO &amp; Brand ]</button>
         </div>
       </div>
 
@@ -114,10 +115,16 @@ require_once __DIR__ . '/includes/header.php';
               </ul>
             </div>
 
-            <div style="display: flex; align-items: center; justify-content: space-between; padding-top: 0.9rem; border-top: 1px dashed #E2D4BE;">
-              <span style="font-family: var(--font-mono); font-size: 0.68rem; font-weight: 600; color: #7D6B58; text-transform: uppercase;">
-                <?= htmlspecialchars($srv['category']) ?>
-              </span>
+            <div style="display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; flex-wrap: wrap; padding-top: 0.95rem; border-top: 1px dashed #E2D4BE;">
+              <a href="https://wa.me/917002201534?text=<?= rawurlencode("Hi Blue Hour Creative Studios, I would like to inquire about *" . $srv['title'] . "*.\n\nPlease share timeline, deliverables, and pricing details.") ?>"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 style="display: inline-flex; align-items: center; gap: 0.42rem; background: #1B9E4B; color: #FFFFFF; font-family: var(--font-body); font-size: 0.8rem; font-weight: 700; padding: 0.45rem 0.95rem; border-radius: 9999px; box-shadow: 0 3px 10px rgba(27, 158, 75, 0.25); transition: transform 0.2s ease, background 0.2s ease;"
+                 onmouseover="this.style.background='#15803D'; this.style.transform='translateY(-1px)';"
+                 onmouseout="this.style.background='#1B9E4B'; this.style.transform='translateY(0)';">
+                <i class="fa-brands fa-whatsapp" style="font-size: 0.95rem;"></i>
+                <span>WhatsApp</span>
+              </a>
               <a href="contact.php?service=<?= urlencode($srv['title']) ?>" style="font-family: var(--font-hand); font-size: 1.25rem; font-weight: 700; color: var(--accent-orange-deep); display: inline-flex; align-items: center; gap: 0.4rem;">
                 <span>Reserve This Craft</span>
                 <i class="fa-solid fa-arrow-right" style="font-size: 0.8rem;"></i>

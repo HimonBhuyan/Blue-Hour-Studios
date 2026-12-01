@@ -201,18 +201,22 @@ ul {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 0.75rem;
 }
 
 .brand-badge {
   display: flex;
   align-items: center;
   gap: 0.75rem;
+  min-width: 0;
+  flex-shrink: 1;
 }
 
 .brand-badge img {
   width: 34px;
   height: 34px;
   object-fit: contain;
+  flex-shrink: 0;
 }
 
 .brand-wordmark {
@@ -269,6 +273,27 @@ ul {
   display: flex;
   align-items: center;
   gap: 0.85rem;
+}
+
+.btn-insta-pill {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+  color: #FFFDF9;
+  font-size: 1.05rem;
+  flex-shrink: 0;
+  transition: all 0.25s ease;
+}
+
+html[data-theme="light"] .btn-insta-pill {
+  background: rgba(232, 141, 56, 0.14);
+  border-color: rgba(160, 110, 50, 0.48);
+  color: #231A12;
 }
 
 .btn-reserve-table {
@@ -352,10 +377,61 @@ ul {
 }
 
 @media (max-width: 480px) {
-  .btn-reserve-table {
-    padding: 0.45rem 0.85rem;
-    font-size: 0.78rem;
+  .site-header .container {
+    padding-left: 0.85rem;
+    padding-right: 0.85rem;
+  }
+
+  .nav-row {
+    gap: 0.45rem;
+  }
+
+  .brand-badge {
+    gap: 0.42rem;
+    flex-shrink: 0;
+  }
+
+  .brand-badge img {
+    width: 26px;
+    height: 26px;
+  }
+
+  .brand-wordmark {
+    font-size: 0.84rem;
     white-space: nowrap;
+  }
+
+  .brand-wordmark span:last-child {
+    font-size: 0.58rem;
+  }
+
+  .nav-actions {
+    gap: 0.38rem;
+    flex-shrink: 0;
+  }
+
+  .btn-insta-pill {
+    width: 30px;
+    height: 30px;
+    font-size: 0.85rem;
+  }
+
+  .btn-reserve-table {
+    padding: 0.36rem 0.65rem;
+    font-size: 0.72rem;
+    gap: 0.25rem;
+    white-space: nowrap;
+  }
+
+  .btn-reserve-table i {
+    display: none;
+  }
+
+  .menu-toggle-btn {
+    width: 32px;
+    height: 32px;
+    font-size: 1rem;
+    flex-shrink: 0;
   }
 }
 
@@ -1088,20 +1164,24 @@ ul {
 
 .disciplines-grid {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 1.25rem;
 }
 
 @media (max-width: 1120px) {
   .disciplines-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 440px) {
   .disciplines-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1fr;
   }
+}
+
+.srv-scrap-card {
+  scroll-margin-top: 96px;
 }
 
 .discipline-card {
@@ -2238,12 +2318,15 @@ html[data-theme="light"] .bh-preloader-track {
 
 /* Mobile & Tablet Responsive Grids & Partner Brand Cards */
 .partner-logos-grid {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 1.35rem;
 }
 
 .partner-brand-card {
+  flex: 0 0 calc(20% - 1.15rem);
+  min-width: 170px;
   position: relative;
   background: #FFFDF9;
   padding: 9px 9px 12px 9px;
@@ -2353,15 +2436,20 @@ html[data-theme="light"] .bh-preloader-track {
 }
 
 @media (max-width: 900px) {
-  .partner-logos-grid {
-    grid-template-columns: repeat(3, 1fr);
+  .partner-brand-card {
+    flex: 0 0 calc(33.333% - 1rem);
+    min-width: 140px;
   }
 }
 
 @media (max-width: 600px) {
   .partner-logos-grid {
-    grid-template-columns: repeat(2, 1fr);
     gap: 0.85rem;
+  }
+
+  .partner-brand-card {
+    flex: 0 0 calc(50% - 0.5rem);
+    min-width: 120px;
   }
 
   .founder-dossier-inner {
@@ -2623,5 +2711,295 @@ html[data-theme="light"] .bh-preloader-track {
     opacity: 1 !important;
     transform: none !important;
     transition: none !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   15. INSTAGRAM STUDIO SCRAPBOOK SECTION & HEADER PILL
+   -------------------------------------------------------------------------- */
+html[data-theme="light"] #instagram {
+  background: #EFE6D5 !important;
+  border-top-color: rgba(90, 70, 45, 0.14) !important;
+}
+
+.hero-insta-quickbar {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  padding: 0.5rem 0.9rem 0.5rem 0.6rem;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px dashed rgba(232, 141, 56, 0.45);
+  margin-bottom: 1.75rem;
+}
+
+html[data-theme="light"] .hero-insta-quickbar {
+  background: rgba(255, 253, 249, 0.78);
+  border-color: rgba(180, 110, 45, 0.45);
+}
+
+.hero-insta-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #FFFDF9;
+}
+
+html[data-theme="light"] .hero-insta-badge {
+  color: #231A12;
+}
+
+.hero-insta-icon {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af);
+  color: #FFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+}
+
+.hero-insta-action {
+  font-family: var(--font-hand);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--accent-orange);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.hero-insta-action:hover {
+  color: var(--accent-orange-hover);
+  text-decoration: underline;
+}
+
+.btn-insta-pill:hover {
+  background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af);
+  border-color: transparent;
+  color: #FFF;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(221, 42, 123, 0.4);
+}
+
+.insta-profile-banner {
+  position: relative;
+  background: var(--bg-kraft-note);
+  color: #261D15;
+  border: 1px solid var(--bg-kraft-border);
+  border-radius: 8px;
+  padding: 2rem 2.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.38);
+  margin-bottom: 3rem;
+}
+
+.insta-profile-left {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.insta-avatar-ring {
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  padding: 3px;
+  background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af);
+  flex-shrink: 0;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.insta-avatar-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: #FFFDF9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  overflow: hidden;
+}
+
+.insta-avatar-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.insta-feed-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+@media (max-width: 1024px) {
+  .insta-feed-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 580px) {
+  .insta-feed-grid {
+    grid-template-columns: 1fr;
+  }
+  .insta-profile-banner {
+    padding: 1.5rem 1.25rem;
+  }
+}
+
+.insta-polaroid-card {
+  position: relative;
+  background: #FFFDF9;
+  padding: 12px 12px 18px 12px;
+  border-radius: 3px;
+  box-shadow: var(--shadow-polaroid);
+  border: 1px solid rgba(220, 210, 195, 0.35);
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.32s ease;
+}
+
+.insta-feed-grid .insta-polaroid-card:nth-child(odd) {
+  transform: rotate(-1.5deg);
+}
+
+.insta-feed-grid .insta-polaroid-card:nth-child(even) {
+  transform: rotate(1.5deg);
+}
+
+.insta-polaroid-card:hover {
+  transform: rotate(0deg) translateY(-9px) scale(1.02) !important;
+  box-shadow: var(--shadow-polaroid-hover);
+  z-index: 10;
+}
+
+.insta-photo-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 2px;
+  background: #0D1426;
+}
+
+.insta-photo-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.55s ease;
+}
+
+.insta-polaroid-card:hover .insta-photo-frame img {
+  transform: scale(1.05);
+}
+
+.insta-type-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(16, 14, 12, 0.85);
+  color: #FFFDF9;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 600;
+  padding: 0.25rem 0.55rem;
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  backdrop-filter: blur(6px);
+}
+
+.insta-chin {
+  padding-top: 12px;
+}
+
+.insta-caption-title {
+  font-family: var(--font-hand);
+  font-size: 1.38rem;
+  font-weight: 700;
+  color: #211913;
+  line-height: 1.15;
+  margin-bottom: 0.3rem;
+}
+
+.insta-caption-meta {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: #7D6B58;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.insta-spotlight-grid {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 2.75rem;
+  align-items: center;
+}
+
+.insta-spotlight-grid .insta-polaroid-card {
+  transform: rotate(-1.6deg);
+}
+
+.insta-spotlight-grid .insta-polaroid-card:hover {
+  transform: rotate(0deg) translateY(-8px) scale(1.02) !important;
+}
+
+.insta-play-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle, rgba(16, 14, 12, 0.15) 0%, rgba(16, 14, 12, 0.45) 100%);
+  opacity: 0.92;
+  transition: opacity 0.25s ease, background 0.25s ease;
+}
+
+.insta-play-circle {
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  background: rgba(232, 141, 56, 0.94);
+  color: #FFFDF9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  padding-left: 4px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5), 0 0 24px rgba(232, 141, 56, 0.45);
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.insta-polaroid-card:hover .insta-play-circle {
+  transform: scale(1.1);
+  background: var(--accent-orange-hover);
+}
+
+@media (max-width: 860px) {
+  .insta-spotlight-grid {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+  .insta-spotlight-grid .insta-polaroid-card {
+    max-width: 340px;
+    margin: 0 auto;
+    width: 100%;
   }
 }

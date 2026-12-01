@@ -12,12 +12,13 @@ $currentPage = $activePage ?? 'home';
 $baseUrl = 'https://theblue-hour-studios.vercel.app';
 
 $canonicalPathMap = [
-    'home'     => '/',
-    'services' => '/services',
-    'works'    => '/portfolio/',
-    'pricing'  => '/pricing',
-    'team'     => '/team',
-    'contact'  => '/contact/',
+    'home'      => '/',
+    'services'  => '/services',
+    'works'     => '/portfolio/',
+    'pricing'   => '/pricing',
+    'instagram' => '/instagram',
+    'team'      => '/team',
+    'contact'   => '/contact/',
 ];
 $canonicalPath = !empty($customCanonicalPath)
     ? $customCanonicalPath
@@ -161,12 +162,16 @@ $ogImage = $baseUrl . '/og-image.jpg';
             <li><a href="services.php" class="nav-link <?= $currentPage === 'services' ? 'active' : '' ?>">Disciplines</a></li>
             <li><a href="works.php" class="nav-link <?= $currentPage === 'works' ? 'active' : '' ?>">Works</a></li>
             <li><a href="pricing.php" class="nav-link <?= $currentPage === 'pricing' ? 'active' : '' ?>">Pricing</a></li>
+            <li><a href="instagram.php" class="nav-link <?= $currentPage === 'instagram' ? 'active' : '' ?>">Instagram</a></li>
             <li><a href="team.php" class="nav-link <?= $currentPage === 'team' ? 'active' : '' ?>">About</a></li>
             <li><a href="contact.php" class="nav-link <?= $currentPage === 'contact' ? 'active' : '' ?>">Contact</a></li>
           </ul>
         </nav>
 
         <div class="nav-actions">
+          <a href="https://www.instagram.com/bluehourcreative.studio/" target="_blank" rel="noopener noreferrer" class="btn-insta-pill" aria-label="Follow @bluehourcreative.studio on Instagram" title="Follow @bluehourcreative.studio on Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
           <a href="contact.php" class="btn-reserve-table">
             <i class="fa-regular fa-calendar-check" style="color: var(--accent-orange);"></i>
             <span>Reserve a Brief</span>
